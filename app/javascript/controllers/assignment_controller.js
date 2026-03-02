@@ -31,8 +31,10 @@ function htmlInlineFeatureCheckbox(elementName, checked) {
         .concat('<input class="form-check-input feature-restriction" type="checkbox" id="checkbox-')
         .concat(elementName, '" value="')
         .concat(elementName, '" ')
+        .concat(checked ? 'checked' : '')
         .concat('>\n')
-        .concat('<div class="primary-checkpoint"></div>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;')
+        .concat('<div class="primary-checkpoint"></div>')
+        .concat('<span class="checkbox-label">')
         .concat(elementName, '</span></label>\n</div>');
 }
 
