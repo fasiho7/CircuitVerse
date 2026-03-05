@@ -18,3 +18,47 @@
   margin-bottom: 6px;
   margin-top: 6px;
 }
+
+/* Fix checkbox alignment in restricted elements */
+.form-check {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.form-check-input {
+  margin-right: 10px;
+  position: relative;
+  margin-left: 0;
+}
+
+.form-check-inline {
+  display: inline-flex;
+  align-items: center;
+  margin-right: 20px;
+  margin-bottom: 10px;
+}
+
+.primary-checkpoint-container {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.circuit-element-category {
+  margin-bottom: 15px;
+}
+
+.restricted-elements-list .form-check {
+  padding: 5px 0;
+  border-bottom: 1px solid #f0f0f0;
+}
+
+.restricted-elements-list .form-check:last-child {
+  border-bottom: none;
+}
+
+.checkbox-label {
+  margin-left: 8px;
+  font-weight: normal;
+}
